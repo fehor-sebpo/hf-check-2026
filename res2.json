@@ -1,0 +1,26 @@
+{
+ "whoami": [
+  403,
+  "{\"error\":\"The Hugging Face account associated with user Nanditha98 has been locked out following the violation of our Terms of Service. If you think this is mistake, you can contact safety@huggingface.co.\"}"
+ ],
+ "models": [
+  200,
+  "[]"
+ ],
+ "datasets": [
+  200,
+  "[]"
+ ],
+ "spaces": [
+  200,
+  "[]"
+ ],
+ "models_tok": [
+  403,
+  "{\"error\":\"The Hugging Face account associated with user Nanditha98 has been locked out following the violation of our Terms of Service. If you think this is mistake, you can contact safety@huggingface.co.\"}"
+ ],
+ "whoami_other": [
+  401,
+  "{\"error\":\"Invalid username or password.\"}"
+ ]
+}
