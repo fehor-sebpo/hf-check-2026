@@ -22,5 +22,9 @@
  "whoami_other": [
   401,
   "{\"error\":\"Invalid username or password.\"}"
+ ],
+ "router_models": [
+  403,
+  "{\"error\":\"The Hugging Face account associated with user Nanditha98 has been locked out following the violation of our Terms of Service. If you think this is mistake, you can contact safety@huggingface.co.\"}"
  ]
 }
