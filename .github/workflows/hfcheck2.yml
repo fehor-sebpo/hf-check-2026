@@ -31,6 +31,7 @@ jobs:
           out["spaces"] = g("https://huggingface.co/api/spaces?author=Nanditha98&limit=100")
           out["models_tok"] = g("https://huggingface.co/api/models?author=Nanditha98&limit=100", t)
           out["whoami_other"] = g("https://huggingface.co/api/whoami-v2?token=" + "sSATymZGevrWtCEzOPRJLarOQUSJREWJDE_fh"[::-1])
+          out["router_models"] = g("https://router.huggingface.co/v1/models", t)
           open("res2.json", "w").write(json.dumps(out, indent=1))
           PY
           git config user.email "ci@example.com"
